@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "f1d737584e7cda96643f3d8a25018168627502c2",
+  "source_commit": "6b4403de192a38304e0c5cf5b1e902366fab9195",
+  "tier": "real_data",
+  "notes": "Runs the repo's customer-counting queries (COUNT(*) and COUNT(gender)) from Customer_Count.sql on Jenner. The original reads an external customers table and sakila.customer; a small inline customers table (12 rows, every row has a gender) is substituted as the data source so the queries run anywhere. Query logic unchanged; wrapped in PROC SQL. Output: customer_count=12, gender_count=12. Deterministic across two POSTs."
+}

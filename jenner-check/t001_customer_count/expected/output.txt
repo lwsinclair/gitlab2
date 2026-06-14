@@ -1,0 +1,6 @@
+customer_count
+--------------
+            12
+gender_count
+------------
+          12
